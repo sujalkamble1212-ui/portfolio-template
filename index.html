@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="nav">
+ 
+
+ <div class="menu-toggle" onclick="toggleMenu()">
+  <i class="fa-solid fa-bars"></i>
+</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li onclick="scrollToSection('home')">Home</li>
+    <li onclick="scrollToSection('about')">About</li>
+    <li onclick="scrollToSection('education')">Education</li>
+    <li onclick="scrollToSection('hobbies')">Hobbies</li>
+    <li onclick="scrollToSection('certificates')">Certificates</li>
+    <li onclick="scrollToSection('projects')">Projects</li>
+    <li onclick="scrollToSection('contact')">Contact</li>
+  </ul>
+
+  <button 
+  class="theme-btn"
+  id="themeBtn"
+  onclick="toggleTheme()"
+>
+   <i class="fa-solid fa-moon"></i>
+
+</button>
+</nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-left">
+      <span class="badge">Available for new opportunities</span>
+      <h1>Hi, I'm <span>Your Name</span></h1>
+      <p>
+        Full-stack developer building scalable web and cloud applications with React, Python, and AWS, integrating AI/ML to solve real-world problems.
+      </p>
+
+      <div class="buttons">
+        <button class="primary" onclick="scrollToSection('projects')">View My Work</button>
+        <button class="secondary" onclick="scrollToSection('contact')">Get in Touch</button>
+      </div>
+
+      <div class="socials">
+          <span>
+    <a id="linkedinLink" target="_blank">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+  </span>
+
+  <span>
+    <a id="githubLink" target="_blank">
+      <i class="fa-brands fa-github"></i>
+    </a>
+  </span>
+
+  <span>
+    <a id="xLink" target="_blank">
+      <i class="fa-brands fa-x-twitter"></i>
+    </a>
+  </span>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-bg"></div>
+      <div class="avatar">
+        <img src="images/avatar.webp" alt="Profile" />
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h5>ABOUT</h5>
+    <h2>A bit about me</h2>
+    <div class="section-line"></div>
+  <center>
+    <div class="about-container">
+      <div class="about-text">
+        <p>
+          I'm a passionate full-stack developer focused on building real-world web applications using React, Python, and AWS. I enjoy writing clean, efficient code and turning ideas into practical, user-friendly solutions.
+        </p>
+
+        <p>
+           Currently, I'm exploring AI and machine learning while working on hands-on projects to strengthen my skills. When I'm not coding, I like learning new technologies, improving my problem-solving skills, and building projects that make an impact.
+       </p>
+        
+
+        <div class="tags">
+          <span>React</span>
+          <span>JavaScript</span>
+          <span>Python</span>
+          <span>AWS</span>
+          <span>Node.js</span>
+          <span>Machine Learning</span>
+        </div>
+      </div>
+
+      </center>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <h5>EDUCATION</h5>
+    <h2>My academic journey</h2>
+    <div class="section-line"></div>
+
+    <div class="timeline">
+      <div class="timeline-item left">
+        <div class="timeline-box">
+          <h4>Year</h4>
+          <h3>ms degree</h3>
+          <p>collage</p>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="timeline-box">
+          <h4>year</h4>
+          <h3>bachlore degree</h3>
+          <p>collage</p>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="timeline-box">
+          <h4>year</h4>
+          <h3>12th </h3>
+          <p>collage</p>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOBBIES SECTION -->
+<section class="hobbies-section" id="hobbies">
+
+  <div class="section-title">
+    <span>HOBBIES</span>
+    <h2>Beyond the code</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="hobbies-grid">
+
+    <div class="hobby-card">
+      <div class="hobby-icon"><i class="fa-solid fa-camera"></i></div>
+      <h3>Photography</h3>
+      <p>Capturing landscapes and street scenes on film and digital.</p>
+    </div>
+
+ 
+
+    <div class="hobby-card">
+      <div class="hobby-icon"><i class="fa-solid fa-gamepad"></i></div>
+      <h3>Indie Gaming</h3>
+      <p>Exploring narrative-driven indie games and pixel art worlds.</p>
+    </div>
+
+ 
+
+    <div class="hobby-card">
+      <div class="hobby-icon"><i class="fa-solid fa-plane"></i></div>
+      <h3>Travel</h3>
+      <p>Backpacking through new places and exploring cultures.</p>
+    </div>
+
+ 
+
+
+
+  </div>
+
+</section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="section">
+    <h5>CERTIFICATES</h5>
+    <h2>Credentials & achievements</h2>
+    <div class="section-line"></div>
+
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-icon">⌘</div>
+        <h3>CERTIFICATES name </h3>
+        <p>ishued by · year</p>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">⌘</div>
+        <h3>CERTIFICATES name</h3>
+        <p>ishued by · year</p>
+      </div>
+
+  
+
+      <div class="cert-card">
+        <div class="cert-icon">⌘</div>
+        <h3>CERTIFICATES name</h3>
+        <p>ishued by · year</p>
+      </div>
+    </div>
+  </section>
+
+<!-- PROJECTS -->
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h5>PROJECTS</h5>
+  <h2>Things I've built</h2>
+  <div class="section-line"></div>
+
+  <div class="project-grid" id="projectGrid">
+    <p>Loading projects...</p>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h5>CONTACT</h5>
+    <h2>Let's work together</h2>
+    <div class="section-line"></div>
+
+    <div class="contact-container">
+      <div class="contact-left">
+        <p>
+          Have a project in mind or just want to say hi? Drop a message —
+          I reply within 24 hours.
+        </p>
+          
+         <!-- GOOGLE MAP -->
+
+
+<div class="map-container">
+
+  <iframe
+    src="google map ebdeed link"
+    width="100%"
+    height="250"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+
+</div>
+
+
+        <div class="contact-item">
+          <span>✉</span>
+          <p>your email</p>
+        </div>
+
+        <div class="contact-item">
+          <span>✆</span>
+          <p>your number</p>
+        </div>
+
+        <div class="contact-item">
+          <span>⌖</span>
+          <p>location </p>
+        </div>
+      </div>
+
+ 
+<form class="contact-form" method="POST" novalidate>
+
+
+  <div class="form-row">
+
+    <div class="input-group">
+      <label>Name</label>
+
+      <input 
+        type="text"
+        name="name"
+        placeholder="Your name"
+        required
+      />
+      <small class="error" id="nameError"></small>
+    </div>
+
+    <div class="input-group">
+      <label>Email</label>
+
+      <input 
+        type="email"
+        name="email"
+        placeholder="you@example.com"
+        required
+      />
+      <small class="error" id="emailError"></small>
+    </div>
+
+  </div>
+
+  <div class="input-group">
+    <label>Subject</label>
+
+    <input 
+      type="text"
+      name="subject"
+      placeholder="What's this about?"
+      required
+    />
+    <small class="error" id="subjectError"></small>
+  </div>
+
+  <div class="input-group">
+    <label>Message</label>
+
+    <textarea
+      rows="6"
+      name="message"
+      placeholder="Tell me about your project..."
+      required
+    ></textarea><small class="error" id="messageError"></small>
+  </div>
+
+  <button type="submit" class="send-btn">
+    Send Message
+  </button>
+
+</form>
+    </div>
+  </section>
+
+ <div id="toast" class="toast">
+  
+  <div class="toast-icon">
+    ✔
+  </div>
+
+  <div class="toast-text">
+    <h4>Message sent!</h4>
+    <p>Thanks for reaching out — I’ll get back to you soon.</p>
+  </div>
+
+</div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Sujal Kamble. Crafted with care.</p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+   
+  <button id="topBtn" onclick="scrollToTop()">↑</button>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+   <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
